@@ -1,0 +1,6 @@
+{
+  "name": "Finanzio",
+  "description": "Moderne Schweizer Finanz-Web-App für Budgetierung, Rechnungsmanagement, Einkaufsplanung und Sparziele. Dein Geld. Dein Plan. Deine Freiheit.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
